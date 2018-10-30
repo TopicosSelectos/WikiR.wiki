@@ -5,6 +5,10 @@
 **str(variable)** Funcion que determina la estructura de la variable 
 
 
-
-
 **read.csv()** Lee un archivo y lo convierte a dataframe 
+
+## Google's R Style Guide
+
+R is a high-level programming language used primarily for statistical computing and graphics. The goal of the R Programming Style Guide is to make our R code easier to read, share, and verify. The rules below were designed in collaboration with the entire R user community at Google.   
+
+[Website](https://google.github.io/styleguide/Rguide.xml?fbclid=IwAR2K1CJpGGT2PNrMScgr1wK0XsHqckFP0D_02rNiePtXFyVhR9m44amAsWQ)
