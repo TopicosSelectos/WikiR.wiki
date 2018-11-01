@@ -27,3 +27,7 @@ R is a high-level programming language used primarily for statistical computing 
 [Cuestionario de diferentes tipos de uso de estilos arquitectonicos](https://www.kaggle.com/qadeemkhan/dataset-of-software-architectural-styles)
 
 [Archivo de dataset de UML](http://oss.models-db.com/Downloads/lindholmendb_v2/UMLFiles_List_V2.0.csv)
+
+### Software Operational Data
+
+[S.O.D.P.L](https://www.kaggle.com/anomalydetectionml/features)
