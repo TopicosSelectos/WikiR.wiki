@@ -5,9 +5,10 @@
 [The Lindholmen Dataset](http://oss.models-db.com/)
 
 ## Kaggle
-[GitHub Repos](https://www.kaggle.com/github/github-repos)
-[Top 980 Starred Open Source Projects on GitHub](https://www.kaggle.com/chasewillden/topstarredopensourceprojects/home)
-[Stack Overflow Data](https://www.kaggle.com/stackoverflow/stackoverflow/home)
+[GitHub Repos](https://www.kaggle.com/github/github-repos)    
+[Top 980 Starred Open Source Projects on GitHub](https://www.kaggle.com/chasewillden/topstarredopensourceprojects/home)   
+[Stack Overflow Data](https://www.kaggle.com/stackoverflow/stackoverflow/home)   
+
 
 ## Additional Resources
 #### Google's R Style Guide
