@@ -20,3 +20,10 @@ R is a high-level programming language used primarily for statistical computing 
 
 **read.csv()** Lee un archivo y lo convierte a dataframe 
 
+
+## Software Datasets
+### Tipos de proyectos y Archivos UML de desarrollo de Software
+
+[Cuestionario de diferentes tipos de uso de estilos arquitectonicos](https://www.kaggle.com/qadeemkhan/dataset-of-software-architectural-styles)
+
+[Archivo de dataset de UML](http://oss.models-db.com/Downloads/lindholmendb_v2/UMLFiles_List_V2.0.csv)
